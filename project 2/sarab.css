@@ -1,0 +1,409 @@
+h1,h2,h3,p,button{
+
+    margin:8px 8%;
+    padding: 2px 1%;
+}
+/* Base reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #2d3748;
+  line-height: 1.6;
+  /* Replace the URL with your mountain/forest image */
+  background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") no-repeat center center/cover;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Overlay to make text readable */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 50, 0, 0.35); /* dark green overlay */
+  z-index: -1;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  margin: 10px 0;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #1e3a1e; /* forest green */
+}
+
+h2 {
+  font-size: 2rem;
+  color: #032c20; /* emerald */
+}
+
+h3, h4 {
+  color: #072718;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+nav button {
+  background: rgba(255, 255, 255, 0.85);
+  color: #065f46;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+nav button:hover {
+  background: #065f46;
+  color: #fff;
+}
+
+/* General buttons */
+button {
+  background: #308b5e;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 15px 0;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #22543d;
+}
+
+/* Sections */
+section {
+  margin: 40px auto;
+  max-width: 900px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Images */
+section img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+/* Pricing table */
+.plans {
+  width: 100%;
+  max-width: 800px;
+  margin: 40px auto;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.plans th, .plans td {
+  padding: 15px 20px;
+  text-align: left;
+  border-bottom: 1px solid #c6f6d5; /* light green border */
+  vertical-align: top;
+}
+
+.plans th {
+  background: #48bb78; /* medium green */
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.plans tr:last-child td {
+  border-bottom: none;
+}
+
+.plans ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.plans button {
+  background: #38a169;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.plans button:hover {
+  background: #22543d;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.5rem; }
+}
+/* Reset / remove default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") no-repeat center center/cover;
+  min-height: 100vh;
+  color: #2d3748;
+  padding: 0;        /* 🔹 remove body padding */
+}
+
+/* Fix heading spacing */
+h1, h2, h3, h4 {
+  margin: 0;        /* 🔹 no default gap */
+  text-align: center;
+}
+
+/* Add controlled spacing later */
+section, nav {
+  margin-top: 20px;
+}
+/* Center all buttons */
+button {
+  display: block;              /* makes button take full width line */
+  margin: 15px auto;           /* auto centers horizontally */
+  background: #2f855a;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #22543d;
+}
+
+/* Center all images */
+img {
+  display: block;              /* remove inline gap */
+  margin: 20px auto;           /* center horizontally */
+  max-width: 80%;              /* prevent overflow on small screens */
+  border-radius: 12px;
+}
+/* 🔹 Animation keyframes */
+@keyframes fadeSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 🔹 Apply to headings */
+h1, h2, h3 {
+  animation: fadeSlideDown 1s ease-out forwards;
+}
+
+/* 🔹 Apply to buttons */
+button {
+  display: block;
+  margin: 15px auto;
+  background: #2f855a;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+  opacity: 0;                        /* start hidden */
+  animation: fadeSlideUp 1s ease-out forwards;
+  animation-delay: 0.5s;             /* delay so it appears after heading */
+}
+
+button:hover {
+  background: #22543d;
+}
+
+/* 🔹 Apply to images */
+img {
+  display: block;
+  margin: 20px auto;
+  max-width: 80%;
+  border-radius: 12px;
+  opacity: 0;                        /* start hidden */
+  animation: fadeZoom 1s ease-out forwards;
+  animation-delay: 0.8s;             /* appear after text + buttons */
+}
+
+/* Plans Section */
+.plans-section {
+  text-align: center;
+  margin: 60px auto;
+  color: #1e3a1e;
+}
+
+.plans-section h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #065f46;
+}
+
+.plans-section p {
+  margin-bottom: 30px;
+  color: #2d3748;
+}
+
+/* Container */
+.plans-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Each card */
+.plan-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 12px;
+  width: 280px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+}
+
+.plan-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #22543d;
+}
+
+.plan-card .price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #38a169;
+  margin: 10px 0;
+}
+
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+  color: #2f855a;
+}
+
+.plan-card ul li {
+  margin: 8px 0;
+}
+
+/* Buttons */
+.plan-card button {
+  background: #2f855a;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.plan-card button:hover {
+  background: #22543d;
+}
+/* Footer Styling */
+.site-footer {
+  background: linear-gradient(to right, #22543d, #2f855a);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.site-footer h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.site-footer p {
+  margin: 5px 0;
+}
+
+.footer-details {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 25px 0;
+  flex-wrap: wrap;
+}
+
+.footer-details h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  color: #f0fff4;
+}
+
+.footer-details p {
+  margin: 3px 0;
+  font-size: 0.95rem;
+}
+
+.copyright {
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: #c6f6d5;
+}
